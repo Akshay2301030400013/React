@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# React Quiz App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React learning project configured as `quiz-app`, with Bootstrap for user interface components and Create React App for local development and production builds.
 
-## Available Scripts
+**Developer:** [Akshay](https://github.com/Akshay-M-Gupta)
 
-In the project directory, you can run:
+> **Repository status:** The default branch currently contains package configuration and a lockfile. The React source and public assets must be added before the application can be started or built.
 
-### `npm start`
+## Intended workflow
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The package name identifies this as a quiz-app project. The following is the intended experience, to be confirmed once the UI source is added.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```mermaid
+flowchart TD
+    A["Open quiz"] --> B["View question"]
+    B --> C["Select an answer"]
+    C --> D{"More questions?"}
+    D -->|Yes| B
+    D -->|No| E["View result"]
+```
 
-### `npm test`
+## Technology stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Area | Technology |
+| --- | --- |
+| Frontend | JavaScript, React 18, React DOM |
+| UI | Bootstrap 5, React Bootstrap |
+| Build tooling | Create React App, react-scripts 5 |
+| Testing dependencies | React Testing Library, Jest DOM, User Event |
+| Performance tooling | Web Vitals |
 
-### `npm run build`
+## Repository structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Path | Purpose |
+| --- | --- |
+| `package.json` | Dependencies, project metadata and npm scripts |
+| `package-lock.json` | Locked dependency versions |
+| `.gitignore` | Files excluded from Git |
+| `src/` (needed) | React components, quiz state and entry point |
+| `public/` (needed) | HTML entry document and static assets |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Local development
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+After restoring the missing application source, install Node.js and npm, then run:
 
-### `npm run eject`
+```bash
+git clone https://github.com/Akshay-M-Gupta/React.git
+cd React
+npm ci
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Open [http://localhost:3000](http://localhost:3000).
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Command | Purpose |
+| --- | --- |
+| `npm start` | Start the development server |
+| `npm test` | Run the interactive test runner |
+| `npm run build` | Generate production output in `build/` |
+| `npm run eject` | Expose the build configuration permanently (optional and irreversible) |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Deployment
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Once the source is complete and the production build succeeds, deploy the generated `build/` folder to a static hosting service.
 
-## Learn More
+## References
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- [React documentation](https://react.dev/)
+- [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started)
+- [Deployment guide](https://facebook.github.io/create-react-app/docs/deployment)
+- [Troubleshooting](https://facebook.github.io/create-react-app/docs/troubleshooting)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Author
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Akshay Gupta · [GitHub profile](https://github.com/Akshay-M-Gupta)
